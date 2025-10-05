@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register</title>
+    <style>
+        body {
+            background-color: lightgray;
+        }
+
+        .container {
+            background: white;
+            width: 600px;
+            padding: 1.5rem;
+            margin: 50px auto;
+            border-radius: 10px;
+            box-shadow: 0 20px 35px black;
+        }
+
+        h1 {
+            font-weight: bold;
+            text-align: center;
+            font-size: 1.5rem;
+        }
+
+        form {
+            margin: 1.2rem;
+        }
+
+        input {
+            color: inherit;
+            width: 100%;
+            background-color: transparent;
+            border: none;
+            border-bottom: 1px solid #757575;
+            padding-left: 1.5px;
+            font-size: 15px;
+        }
+
+        .input-group {
+            padding: 1% 0;
+            position: relative;
+        }
+
+        .input-group i {
+            position: absolute;
+            color: black;
+        }
+
+        input:focus {
+            background-color: transparent;
+            outline: transparent;
+            border-bottom: 2px solid hsl(327, 90%, 28%);
+        }
+
+        input::placeholder {
+            color: transparent;
+        }
+
+        label {
+            color: #757575;
+            position: relative;
+            left: 0.2rem;
+            top: -1.3rem;
+            cursor: auto;
+            transition: 0.3s ease all;
+        }
+
+        input:focus~label,
+        input:not(:placeholder-shown)~label {
+            top: -3em;
+            color: hsl(327, 90%, 28%);
+            font-size: 15px;
+        }
+
+        .recover {
+            text-align: right;
+            font-size: 1rem;
+            margin-bottom: 1rem;
+        }
+
+        button {
+            width: 100%;
+            height: 2rem;
+            background: blue;
+            color: white;
+            font-weight: bold;
+            border-radius: 5px;
+        }
+
+        button:hover {
+            background: darkslateblue;
+        }
+
+        p {
+            text-align: center;
+        }
+
+        a {
+            text-decoration: none;
+            color: blue;
+        }
+
+        a:hover {
+            color: darkslateblue;
+        }
+
+        .card {
+            display: flex;
+            justify-content: space-around;
+            text-align: center;
+        }
+
+        .card img {
+            width: 2rem;
+            height: 2rem;
+            padding: 20px;
+            align-items: center;
+        }
+
+        img {
+            border-radius: 10px;
+            background-color: aliceblue;
+        }
+
+        img:hover {
+        background-color: black;
+        }
+
+        
+        .text{
+            gap: 4rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+    </style>
+</head>
+
+<body>
+    <section class="container">
+
+        <h1>Register</h1>
+        <form action="/register" method="post">
+
+            <!--form header-->
+            <input type="text" id="fname" placeholder="First Name" minlength="5" required>
+            <br>
+            <label for="fname">First Name</label>
+            <br>
+            <br>
+            <input type="text" id="lname" placeholder="Last Name" minlength="5" required>
+            <br>
+            <label for="lname">Last Name</label>
+            <br>
+            <br>
+            <input type="email" id="email" placeholder="Email" required>
+            <br>
+            <label for="email">Email</label>
+            <br>
+            <br>
+            <input type="password" id="password" placeholder="Password" minlength="8" required>
+            <br>
+            <label for="password">Password</label>
+            <br>
+            <br>
+            <input type="password" id="confirm-password" placeholder="Confirm Password" minlength="8" required>
+            <br>
+            <label for="confirm-password">Confirm Password</label>
+            <br>
+            <br>
+            <button type="submit" class="btn btn-primary">Sign Up</button>
+            <br>
+
+            <p style="font-weight: bold;">..........or..........</p>
+
+            <!--form footer-->
+            <div class="card">
+                <div class="img">
+                    <img src="./gg.png" alt="Google img" style="margin-left: 30px;">                    
+                    <img src="./fb.png" alt="Facebook img" style="margin-left: 60px;">
+                </div>
+                </div>
+                <div class="text">
+                    <p>Already have an<br> account?</p>
+                   <p><a href="#">Sign In</a></p>
+                </div>
+            </div>
+        </form>
+    </section>
+</body>
+
+</html>
